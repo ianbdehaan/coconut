@@ -1,0 +1,11 @@
+To run the source code:
+
+# 1 - Create a regular Python venv
+python3 -m venv melody_env
+source melody_env/bin/activate
+
+# 2 - Install system audio dependencies first
+sudo apt-get install portaudio19-dev
+
+# 3 - Install packages
+pip install pyaudio numpy librosa pretty_midi scipy gradio_client

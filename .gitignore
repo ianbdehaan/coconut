@@ -1,0 +1,5 @@
+dist/*
+build/*
+melody_env/*
+*\.mid
+*\.spec
